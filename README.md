@@ -1,78 +1,26 @@
-# Hey, I'm Mayank Kumar (aka Mew-72) 👋
+<h1 align="center">Mayank Kumar</h1>
+<p align="center"><strong>Python · Backend engineering · Developer tools</strong><br>
+Computer Science &amp; Engineering (Data Science) · GITAM University, Bengaluru</p>
 
-Frontend + Python enthusiast building in public — I enjoy crafting clean, responsive UIs and practical tools that solve real problems. Currently leveling up web fundamentals and shipping small projects along the way.
+I build software that connects Python services to devices and developer tools. I’m especially interested in how to test these systems when the hardware or external service isn’t available.
 
-![Followers](https://img.shields.io/github/followers/Mew-72?style=flat&label=Followers)
-![Stars](https://img.shields.io/github/stars/Mew-72?style=flat&label=Stars)
+## Featured project
 
----
+### [Vayudoot](https://github.com/Mew-72/vayudoot) · Offline drone surveys
 
-## Highlights
+Vayudoot turns field boundaries into a survey route, displays geotagged detections on a local dashboard, and generates a report after the flight.
 
-- 🚀 CVLens — Programmatic CV reviewer to match job descriptions  
-  - Live: https://cv-lens.vercel.app  
-  - Repo: [Mew-72/CVLens](https://github.com/Mew-72/CVLens)  
-  - Focus: JavaScript, rules/pattern matching, instant feedback, Vercel deployment
+One challenge was rehearsing a survey without a drone. A simulated autopilot exchanges MAVLink messages with the flight program so I can test the workflow on a laptop.
 
-- 🎨 AwwardsSite — UI/animation experiments inspired by award‑winning web designs
-  - Live: https://spylt-gsap-one.vercel.app 
-  - Repo: [Mew-72/AwwardsSite](https://github.com/Mew-72/AwwardsSite)  
-  - Focus: CSS‑first layouts, interaction polish
+[Mission planner](https://github.com/Mew-72/vayudoot/blob/main/make_mission.py) &nbsp;·&nbsp; [Autopilot simulator](https://github.com/Mew-72/vayudoot/blob/main/fake_autopilot.py) &nbsp;·&nbsp; [Dashboard server](https://github.com/Mew-72/vayudoot/blob/main/webui.py)
 
-- 📚 Web Dev for Beginners (learning fork)  
-  - Repo: [Mew-72/WDFB](https://github.com/Mew-72/WDFB)  
-  - Note: Fork of Microsoft's curriculum that I use for structured learning
+## More projects
 
-- 🗂️ Projects (sandbox and experiments)  
-  - Repo: [Mew-72/Projects](https://github.com/Mew-72/Projects)
+| Project | What it does |
+| :--- | :--- |
+| [**Jarvis**](https://github.com/Mew-72/agentic-desktop) | Uses Google ADK to route requests to specialized agents for coding, research, and GitHub tasks. |
+| [**ScrubAI**](https://github.com/Mew-72/ai-metadata-cleanr) | Removes image metadata locally using the browser’s Canvas API, keeping files on the user’s device. |
 
----
+## Current focus
 
-## Toolbox
-
-- Languages: Python, JavaScript, HTML, CSS
-- Tools: Git, GitHub
-- Hosting: Vercel, GitHub Pages
-- Interests: Frontend engineering, UX polish, practical dev tooling
-
----
-
-## Currently
-
-- 🌱 Deepening web fundamentals (HTML/CSS/JS)
-- 🐍 Building a few Python projects (not yet pushed to GitHub)
-- 🔍 Iterating on CVLens to improve suggestions and keyword relevance
-
----
-
-## Find me
-
-- Portfolio/Pages: https://Mew-72.github.io  
-- GitHub: https://github.com/Mew-72
-
----
-
-### Quick Stats
-
-<!-- Replaced the rank letter with your avatar by hiding the rank icon and adding your profile image -->
-<table>
-  <tr>
-    <td>
-      <img src="https://github.com/Mew-72.png?size=120" alt="Mayank Kumar avatar" width="120" />
-    </td>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=Mew-72&show_icons=true&hide_rank=true&theme=transparent" alt="GitHub stats" height="150" />
-    </td>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mew-72&layout=compact&theme=transparent" alt="Top languages" height="150" />
-    </td>
-  </tr>
-</table>
-
-<!--
-Profile README generated from public profile data + notes:
-- Name: Mayank Kumar (Mew-72)
-- Notable repos: CVLens, AwwardsSite, WDFB (forked for learning), Projects, Mew-72.github.io
-- Skills: Python, JavaScript, HTML, CSS; Hosting: Vercel, GitHub Pages
-- Status: Working on Python projects not yet published
--->
+I’m learning to build and test APIs with **FastAPI**, **PostgreSQL**, and **pytest**, and exploring deployment on **AWS**. I’m open to **backend engineering internships**.
