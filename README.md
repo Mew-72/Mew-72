@@ -1,26 +1,55 @@
-<h1 align="center">Mayank Kumar</h1>
-<p align="center"><strong>Python · Backend engineering · Developer tools</strong><br>
-Computer Science &amp; Engineering (Data Science) · GITAM University, Bengaluru</p>
+<div align="center">
 
-I build software that connects Python services to devices and developer tools. I’m especially interested in how to test these systems when the hardware or external service isn’t available.
+# 🎮 Mayank’s save file
 
-## Featured project
+**Mew-72** &nbsp; · &nbsp; Bengaluru &nbsp; · &nbsp; Usually writing Python
 
-### [Vayudoot](https://github.com/Mew-72/vayudoot) · Offline drone surveys
+</div>
 
-Vayudoot turns field boundaries into a survey route, displays geotagged detections on a local dashboard, and generates a report after the flight.
+Hey, I’m Mayank. I like figuring out what happens behind the scenes when you click a button. Lately that’s meant getting a laptop to talk like a drone.
 
-One challenge was rehearsing a survey without a drone. A simulated autopilot exchanges MAVLink messages with the flight program so I can test the workflow on a laptop.
+So, here’s a little game. You’ve got a survey demo in ten minutes. The dashboard is up. The drone is somewhere else.
 
-[Mission planner](https://github.com/Mew-72/vayudoot/blob/main/make_mission.py) &nbsp;·&nbsp; [Autopilot simulator](https://github.com/Mew-72/vayudoot/blob/main/fake_autopilot.py) &nbsp;·&nbsp; [Dashboard server](https://github.com/Mew-72/vayudoot/blob/main/webui.py)
+## 📡 Mission 01 · Get a heartbeat
 
-## More projects
+The flight program is waiting for a MAVLink heartbeat. **Which file do you open?** Pick one to see what happens.
 
-| Project | What it does |
+<details>
+<summary>🗺️ &nbsp; <code>make_mission.py</code></summary>
+
+You’ve got a flight path, a geofence, and a lovely map of where the drone would go. If you had one.
+
+[Inspect the route planner](https://github.com/Mew-72/vayudoot/blob/main/make_mission.py) or try another file.
+
+</details>
+
+<details>
+<summary>🖥️ &nbsp; <code>webui.py</code></summary>
+
+The dashboard refreshes. Still no drone. Refresh it again if you think it’ll help. I probably would.
+
+[Peek behind the dashboard](https://github.com/Mew-72/vayudoot/blob/main/webui.py) or try another file.
+
+</details>
+
+<details>
+<summary>📡 &nbsp; <code>fake_autopilot.py</code></summary>
+
+**Heartbeat received.** You can rehearse the demo on your laptop.
+
+This is my favorite part of [Vayudoot](https://github.com/Mew-72/vayudoot). The stand-in speaks just enough MAVLink to let the flight program go through its routine. It skips the physics, so a successful rehearsal still leaves the real flight to test.
+
+[Read the stand-in](https://github.com/Mew-72/vayudoot/blob/main/fake_autopilot.py) · **Achievement unlocked** 🏆 Grounded pilot
+
+</details>
+
+## 🕹️ Side quests
+
+| Pick a quest | Your objective |
 | :--- | :--- |
-| [**Jarvis**](https://github.com/Mew-72/agentic-desktop) | Uses Google ADK to route requests to specialized agents for coding, research, and GitHub tasks. |
-| [**ScrubAI**](https://github.com/Mew-72/ai-metadata-cleanr) | Removes image metadata locally using the browser’s Canvas API, keeping files on the user’s device. |
+| [**ScrubAI**](https://github.com/Mew-72/ai-metadata-cleanr) | Strip metadata from a photo without letting it leave your browser. |
+| [**Jarvis**](https://github.com/Mew-72/agentic-desktop) | Give one assistant a task and let it decide which specialist should handle it. |
 
-## Current focus
+## 💾 Next save point
 
-I’m learning to build and test APIs with **FastAPI**, **PostgreSQL**, and **pytest**, and exploring deployment on **AWS**. I’m open to **backend engineering internships**.
+I’m digging into FastAPI and PostgreSQL. Next up, I want to build a multiplayer canvas and find out what happens when two people move the same object at the same time.
