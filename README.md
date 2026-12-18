@@ -1,1 +1,1 @@
-![Mayank Kumar · Mew-72 | Vayudoot — drone ground control station · ScrubAI — browser image metadata remover · Jarvis — multi-agent assistant | Email mayank.thakan7@gmail.com · LinkedIn mayank-kumar77 · Discord mew_on_the_rocks](./mewfetch.svg?v=5cc01e98)
+![Mayank Kumar · Mew-72 | Vayudoot — drone ground control station · ScrubAI — browser image metadata remover · Jarvis — multi-agent assistant | Email mayank.thakan7@gmail.com · LinkedIn mayank-kumar77 · Discord mew_on_the_rocks](./mewfetch.svg?v=ce808fb3)
